@@ -25,6 +25,8 @@ permissions: {}
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # The SDK CDN roles only trust jobs running in this environment
+    environment: cdn-release
     # These permissions are necessary to run the configure-aws-credentials action
     permissions:
       id-token: write
